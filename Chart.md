@@ -1,0 +1,1 @@
+![Front-end Technologies Chart](https://cdn-images-1.medium.com/max/1000/1*s6DocnGRV5y0QdZ_JHN6Xg.png)
